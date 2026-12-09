@@ -65,3 +65,11 @@
   .step .cost { text-align:left; grid-row:auto; }
   .step .meta { grid-template-columns:1fr; }
 }
+
+/* Subscription package: setup price plus monthly price side by side. */
+.step .cost.price-split { display:flex; gap:1.4rem; justify-content:flex-end; align-items:flex-start; }
+.step .cost.price-split > span { display:block; }
+.step .cost.price-split small.per { font-size:14px; margin-top:.1rem; }
+@media (max-width:700px) {
+  .step .cost.price-split { justify-content:flex-start; }
+}
