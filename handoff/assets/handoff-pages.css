@@ -1,0 +1,17 @@
+﻿/* Handoff policy pages: additions on top of the studio stylesheet. */
+.wrap { max-width:52rem; margin-inline:auto; padding-inline:var(--margin); }
+header.wrap { padding-top:1.5rem; padding-bottom:1.5rem; border-bottom:1px solid #c9d6e2; }
+header .logo img { width:176px; height:auto; }
+main.wrap { padding-top:2.5rem; padding-bottom:3rem; overflow-wrap:anywhere; }
+.eyebrow { font-size:15px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--link); }
+main h1 { font-size:clamp(2rem, 5vw, 2.8rem); line-height:1.1; margin-top:.4rem; }
+main section { margin-top:2.2rem; }
+main h2 { font-size:1.35rem; margin-bottom:.5rem; }
+main p { margin-top:.6rem; }
+main a { display:inline-block; }
+a.button { margin-top:1rem; padding:14px 20px; border-radius:var(--r); background:var(--btn); color:var(--btn-ink); text-decoration:none; font-weight:700; min-height:48px; }
+a.button:hover { background:var(--btn-hover); }
+nav.pages { margin-top:3rem; padding-top:1.2rem; border-top:1px solid #c9d6e2; display:flex; flex-wrap:wrap; gap:1.5rem; }
+footer.end { padding-top:2rem; padding-bottom:2rem; }
+footer.end .wrap { display:flex; flex-wrap:wrap; align-items:center; gap:1rem 1.5rem; }
+footer.end p { color:var(--muted); font-size:16px; }
