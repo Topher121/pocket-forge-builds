@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow">
+<title>Belfast Locks | 24-hour locksmith, Holywood &amp; Belfast · Concept preview</title>
+<meta name="description" content="Your local 24-hour locksmith covering Belfast, Holywood, Lisburn, Bangor and surrounding towns.">
+<meta name="theme-color" content="#141414">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root{--font-head:"Archivo",system-ui,sans-serif;--font-body:"Inter",system-ui,sans-serif;--head-weight:800;--head-track:-.025em;
+--bg:#f5f5f2;--bg-alt:#ecebe5;--card:#ffffff;--ink:#141414;--muted:#55585c;--line:#e1e0da;--line-strong:#cfcdc5;
+--accent:#ffc61a;--accent-ink:#141414;--accent-soft:#fff2c2;--accent-text:#8a6400;
+--hdr-bg:#141414;--hdr-ink:#f4f4f1;--hdr-muted:#a7a8a4;--dark:#141414;--dark-ink:#f4f4f1;--dark-muted:#b2b3ae;--ft-bg:#0b0b0b;--radius:14px;--radius-btn:8px}
+
+/* Concept preview base. Theme comes from :root vars set per page. */
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--font-body);font-size:17px;line-height:1.65;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--font-head);line-height:1.08;letter-spacing:var(--head-track,-.02em);font-weight:var(--head-weight,700);text-wrap:balance}
+p{text-wrap:pretty}
+.wrap{width:min(1200px,100% - 2*clamp(1.1rem,4vw,2.5rem));margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+/* Preview banner */
+.pf-banner{background:#0e1726;color:#dfe8f3;font:500 13px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.01em;text-align:center;padding:8px 14px;position:relative;z-index:60}
+.pf-banner strong{color:#fff;font-weight:650}
+@media (max-width:600px){.pf-banner .pf-more{display:none}.pf-banner{font-size:12px;padding:7px 12px}}
+.pf-banner a{color:#55dcf2;text-underline-offset:2px;white-space:nowrap}
+
+/* Header */
+.hdr{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--hdr-bg) 92%,transparent);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;gap:1.25rem;min-height:70px}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;margin-right:auto;min-width:0}
+.mark{width:40px;height:40px;flex:none}
+.brand .bn{font-family:var(--font-head);font-weight:var(--head-weight,700);font-size:1.12rem;line-height:1.05;color:var(--hdr-ink);letter-spacing:-.01em}
+.brand .bs{display:block;font-family:var(--font-body);font-weight:500;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--hdr-muted);margin-top:3px}
+.nav{display:flex;gap:1.6rem}
+.nav a{text-decoration:none;color:var(--hdr-ink);font-size:.95rem;font-weight:500;opacity:.85}
+.nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;font:600 1rem/1 var(--font-body);text-decoration:none;border-radius:var(--radius-btn,10px);padding:.95rem 1.35rem;border:2px solid transparent;transition:transform .15s,background .15s,box-shadow .15s;cursor:pointer;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-primary{background:var(--accent);color:var(--accent-ink);box-shadow:0 8px 24px -10px var(--accent)}
+.btn-primary:hover{transform:translateY(-1px);filter:brightness(1.06)}
+.btn-ghost{border-color:currentColor;color:inherit;background:transparent}
+.btn-ghost:hover{background:color-mix(in srgb,currentColor 10%,transparent)}
+.hdr .btn{padding:.7rem 1rem;font-size:.95rem}
+@media (max-width:900px){.nav{display:none}}
+@media (max-width:480px){.brand .bs{display:none}.hdr .btn .lbl{display:none}.hdr .btn{padding:.7rem .8rem}.brand .bn{font-size:1rem}}
+
+/* Sections */
+section{padding-block:clamp(4rem,9vw,7.5rem)}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font:700 .78rem/1 var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text,var(--accent))}
+.eyebrow::before{content:"";width:22px;height:2px;background:currentColor}
+.sec-head{max-width:760px;margin-bottom:clamp(2.2rem,5vw,3.5rem)}
+.sec-head h2{font-size:clamp(2rem,4.4vw,3.3rem);margin-top:.9rem}
+.sec-head p{color:var(--muted);font-size:1.1rem;margin-top:1rem;max-width:62ch}
+.alt{background:var(--bg-alt)}
+.dark{background:var(--dark);color:var(--dark-ink)}
+.dark .sec-head p,.dark .muted{color:var(--dark-muted)}
+
+/* Cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:clamp(1rem,2vw,1.5rem)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius,16px);padding:clamp(1.4rem,2.5vw,2rem);position:relative;overflow:hidden}
+.card h3{font-size:1.3rem;margin:1.1rem 0 .6rem}
+.card p{color:var(--muted);font-size:.98rem}
+.card ul{list-style:none;margin-top:.9rem;display:grid;gap:.45rem}
+.card li{display:flex;gap:.6rem;font-size:.96rem;color:var(--ink)}
+.card li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--accent);margin-top:.62em}
+.ico{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent-text,var(--accent))}
+.ico svg{width:28px;height:28px}
+.dark .card{background:color-mix(in srgb,var(--dark-ink) 6%,transparent);border-color:color-mix(in srgb,var(--dark-ink) 14%,transparent)}
+.dark .card p{color:var(--dark-muted)}
+.dark .card li{color:var(--dark-ink)}
+
+/* Chips */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem}
+.chip{display:inline-flex;align-items:center;gap:.45rem;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:.92rem;font-weight:500}
+.chip svg{width:16px;height:16px;color:var(--accent-text,var(--accent))}
+
+/* Split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(1.5rem,4vw,3rem);align-items:start}
+@media (max-width:860px){.contact-grid{grid-template-columns:1fr}}
+.c-list{display:grid;gap:1rem}
+.c-item{display:flex;gap:1rem;align-items:flex-start;padding:1.1rem 1.2rem;border-radius:14px;background:var(--card);border:1px solid var(--line);text-decoration:none}
+.c-item .ico{width:44px;height:44px;border-radius:12px}
+.c-item .ico svg{width:22px;height:22px}
+.c-item small{display:block;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.c-item b{font-size:1.08rem;font-weight:600;word-break:break-word}
+a.c-item:hover{border-color:var(--accent)}
+.dark .c-item{background:color-mix(in srgb,var(--dark-ink) 6%,transparent);border-color:color-mix(in srgb,var(--dark-ink) 14%,transparent)}
+.dark .c-item small{color:var(--dark-muted)}
+form.enq{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:var(--radius,16px);padding:clamp(1.4rem,3vw,2.2rem);display:grid;gap:1rem;box-shadow:0 30px 60px -40px rgba(0,0,0,.45)}
+form.enq h3{font-size:1.45rem}
+form.enq .row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media (max-width:560px){form.enq .row{grid-template-columns:1fr}}
+form.enq label{display:grid;gap:.35rem;font-size:.88rem;font-weight:600}
+form.enq input,form.enq select,form.enq textarea{font:inherit;font-size:1rem;padding:.8rem .9rem;border-radius:10px;border:1.5px solid var(--line-strong,var(--line));background:var(--bg);color:var(--ink);width:100%}
+form.enq textarea{min-height:120px;resize:vertical}
+form.enq input:focus,form.enq select:focus,form.enq textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+form.enq .note{font-size:.84rem;color:var(--muted)}
+form.enq .ok{display:none;padding:.9rem 1rem;border-radius:10px;background:var(--accent-soft);font-size:.95rem}
+form.enq.sent .ok{display:block}
+.hours{width:100%;border-collapse:collapse;font-size:1rem}
+.hours td{padding:.6rem 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:600;white-space:nowrap;padding-left:1rem}
+
+/* Footer */
+footer.ft{background:var(--ft-bg,#0b0f14);color:var(--ft-ink,#c9d2dc);padding-block:3.5rem 2rem;font-size:.95rem}
+footer.ft .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+@media (max-width:760px){footer.ft .cols{grid-template-columns:1fr}}
+footer.ft h4{font-family:var(--font-body);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#fff;margin-bottom:.9rem;font-weight:700}
+footer.ft a{color:inherit;text-decoration:none}
+footer.ft a:hover{text-decoration:underline}
+footer.ft .legal{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:space-between;font-size:.84rem;color:#8b97a5}
+
+/* Mobile call bar */
+.callbar{display:none}
+@media (max-width:760px){
+  .callbar{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;position:fixed;left:0;right:0;bottom:0;z-index:55;padding:.65rem .8rem calc(.65rem + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--hdr-bg) 94%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+  .callbar .btn{padding:.85rem .5rem;font-size:.95rem}
+  body{padding-bottom:78px}
+}
+.reveal{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+
+.hdr{border-bottom-color:#2a2a2a}
+.hero{background:#141414;color:#f4f4f1;padding-block:clamp(3rem,7vw,6rem) clamp(3.5rem,8vw,6.5rem);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:auto -10% -40% auto;width:70vw;height:70vw;max-width:900px;max-height:900px;background:radial-gradient(closest-side,rgba(255,198,26,.18),transparent);pointer-events:none}
+.live{display:inline-flex;align-items:center;gap:.6rem;font:700 .8rem/1 var(--font-body);letter-spacing:.12em;text-transform:uppercase;color:var(--accent);border:1px solid rgba(255,198,26,.4);padding:.55rem .85rem;border-radius:999px}
+.live i{width:8px;height:8px;border-radius:50%;background:#3ee07a;box-shadow:0 0 0 0 rgba(62,224,122,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(62,224,122,0)}100%{box-shadow:0 0 0 0 rgba(62,224,122,0)}}
+.hero h1{font-size:clamp(2.6rem,6.4vw,5.2rem);margin-top:1.3rem;text-transform:none}
+.hero h1 span{color:var(--accent)}
+.hero .lead{font-size:clamp(1.05rem,1.6vw,1.25rem);color:#c9cac5;margin-top:1.2rem;max-width:40ch}
+.bigcall{display:flex;align-items:center;gap:1rem;margin-top:2rem;background:var(--accent);color:#141414;text-decoration:none;border-radius:16px;padding:1.1rem 1.4rem;max-width:520px;box-shadow:0 20px 50px -20px rgba(255,198,26,.55)}
+.bigcall .ico{background:#141414;color:var(--accent);width:56px;height:56px;border-radius:14px;flex:none}
+.bigcall small{display:block;font-weight:700;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
+.bigcall b{display:block;font-family:var(--font-head);font-size:clamp(1.7rem,4vw,2.3rem);letter-spacing:-.02em;line-height:1.05}
+.hero .sub{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;margin-top:1.4rem;color:#c9cac5;font-size:.95rem}
+.hero .sub span{display:inline-flex;gap:.45rem;align-items:center}.hero .sub svg{width:17px;height:17px;color:var(--accent)}
+.keyart{width:100%;max-width:460px;margin-inline:auto}
+@media (max-width:860px){.keyart{max-width:240px;order:-1}}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+@media (max-width:1000px){.svc{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:420px){.svc{grid-template-columns:1fr}}
+.svc .card{padding:1.4rem}.svc .card h3{font-size:1.15rem;margin:.9rem 0 .35rem}
+.areas{display:grid;grid-template-columns:repeat(5,1fr);gap:.7rem}
+@media (max-width:860px){.areas{grid-template-columns:repeat(2,1fr)}}
+.area{display:flex;align-items:center;gap:.6rem;padding:1rem 1.1rem;border-radius:12px;background:color-mix(in srgb,var(--dark-ink) 6%,transparent);border:1px solid color-mix(in srgb,var(--dark-ink) 14%,transparent);font-weight:600}
+.area svg{width:18px;height:18px;color:var(--accent);flex:none}
+.brands{display:flex;flex-wrap:wrap;gap:.8rem}
+.brand-pill{font-family:var(--font-head);font-weight:800;font-size:1.15rem;letter-spacing:-.01em;padding:.9rem 1.3rem;border-radius:12px;background:var(--card);border:1px solid var(--line)}
+.trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1rem}.trust .card{padding:1.2rem}.trust h3{font-size:1.08rem}
+
+</style>
+</head>
+<body id="top">
+<div class="pf-banner" role="note"><strong>Concept preview by Pocket Forge Studios</strong> — not the official website of Belfast Locks Ltd.<span class="pf-more"> Details are taken from their public website.</span> <a href="https://belfastlocks.com/" rel="nofollow noopener">Official site: belfastlocks.com</a></div>
+<header class="hdr"><div class="wrap"><a class="brand" href="#top" aria-label="Belfast Locks home"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#ffc61a"/><circle cx="15" cy="23" r="6.5" fill="none" stroke="#141414" stroke-width="3"/><path d="M20 18 31 7M27 11l3 3M24 14l2.5 2.5" stroke="#141414" stroke-width="3" stroke-linecap="round"/></svg><span><span class="bn">Belfast Locks</span><span class="bs">24-hour locksmith</span></span></a><nav class="nav" aria-label="Main"><a href="#services">Services</a><a href="#areas">Areas</a><a href="#security">Mul-T-Lock</a><a href="#contact">Contact</a></nav><a class="btn btn-primary" href="tel:+442890421500"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h3l2 5-2.2 1.3a12 12 0 0 0 6.9 6.9L16 14l5 2v3a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span class="lbl">02890 421500</span></a></div></header>
+<main>
+<section class="hero" aria-labelledby="h1"><div class="wrap split">
+<div class="reveal" style="position:relative"><span class="live"><i></i>24 hours · 7 days · 365 days a year</span>
+<h1 id="h1">Locked out? Lost keys? <span>We'll get you back in.</span></h1>
+<p class="lead">Belfast Locks is your local 24-hour locksmith, covering Belfast, Holywood and towns right across the area, from Lisburn and Bangor to Ballymena and Downpatrick.</p>
+<a class="bigcall" href="tel:+442890421500"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h3l2 5-2.2 1.3a12 12 0 0 0 6.9 6.9L16 14l5 2v3a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></span><span><small>Call now, day or night</small><b>02890 421500</b></span></a>
+<div class="sub"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>92b Bangor Road, Holywood</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg>Mul-T-Lock distributor</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>Cards accepted</span></div></div>
+<div class="reveal" style="position:relative"><svg viewBox="0 0 400 400" class="keyart" role="img" aria-label="Illustration of a lock cylinder and key">
+<defs><linearGradient id="br" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#ffe082"/><stop offset=".5" stop-color="#ffc61a"/><stop offset="1" stop-color="#c58e00"/></linearGradient>
+<linearGradient id="st" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#3a3a3a"/><stop offset="1" stop-color="#1e1e1e"/></linearGradient></defs>
+<circle cx="200" cy="200" r="170" fill="#1d1d1d" stroke="#2c2c2c" stroke-width="2"/>
+<circle cx="200" cy="200" r="128" fill="url(#st)" stroke="#444" stroke-width="2"/>
+<circle cx="200" cy="200" r="92" fill="url(#br)"/>
+<circle cx="200" cy="200" r="74" fill="none" stroke="#9c7000" stroke-width="2" opacity=".5"/>
+<path d="M200 140c-16 0-26 12-26 26 0 10 5 17 12 21l-8 52h44l-8-52c7-4 12-11 12-21 0-14-10-26-26-26z" fill="#141414"/>
+<g transform="rotate(-38 300 300)"><rect x="226" y="286" width="160" height="26" rx="6" fill="url(#br)"/><path d="M262 312v16h14v-10h12v14h14v-20" fill="url(#br)"/><circle cx="372" cy="299" r="30" fill="url(#br)"/><circle cx="378" cy="299" r="10" fill="#1d1d1d"/></g>
+</svg></div></div></section>
+
+<section id="services" aria-labelledby="h-s"><div class="wrap">
+<div class="sec-head"><span class="eyebrow">What we do</span><h2 id="h-s">No problem too small, any hour.</h2><p>From a snapped key at midnight to master-keying a whole building, one call to 02890 421500 gets it sorted.</p></div>
+<div class="svc"><article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M16 7l2 2M14 9l2 2"/></svg></span><h3>Lost keys</h3><p>Locked out or lost your keys? Call us any time.</p></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M16 7l2 2M14 9l2 2"/></svg></span><h3>Broken keys</h3><p>Key snapped in the lock? We&#x27;ll get it out.</p></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><circle cx="12" cy="15.5" r="1.3"/></svg></span><h3>New locks</h3><p>Supplied and fitted to suit your door.</p></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17"/><path d="M4 21h16"/><circle cx="15" cy="12.5" r="1"/></svg></span><h3>uPVC locks</h3><p>Locks and mechanisms for uPVC doors and windows.</p></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6.5a4 4 0 0 0 5 5L12 19a2.1 2.1 0 0 1-3-3l7.5-7.5a4 4 0 0 1-2-2z"/><path d="M14.5 6.5 17 4"/></svg></span><h3>Locks rekeyed</h3><p>Keep the lock, change the key.</p></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 16V11l2-5h10l2 5v5"/><path d="M3 16h18v3h-3M6 19H3v-3"/><circle cx="7.5" cy="16" r="1.5"/><circle cx="16.5" cy="16" r="1.5"/><path d="M5 11h14"/></svg></span><h3>Car opening</h3><p>Locked out of your car? We can help.</p></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6.5a4 4 0 0 0 5 5L12 19a2.1 2.1 0 0 1-3-3l7.5-7.5a4 4 0 0 1-2-2z"/><path d="M14.5 6.5 17 4"/></svg></span><h3>Lock repairs</h3><p>Sticking, stiff or damaged locks repaired.</p></article><article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5z"/><path d="m3 13 9 5 9-5"/></svg></span><h3>Master keying</h3><p>One key for many doors, ideal for businesses.</p></article></div></div></section>
+
+<section class="dark" id="areas" aria-labelledby="h-a"><div class="wrap">
+<div class="sec-head"><span class="eyebrow" style="color:var(--accent)">Areas covered</span><h2 id="h-a">One number for every town we cover.</h2><p>Wherever you are in the area, call 02890 421500 and we'll come to you.</p></div>
+<div class="areas"><div class="area"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Belfast</div><div class="area"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Holywood</div><div class="area"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Carrickfergus</div><div class="area"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Lisburn</div><div class="area"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Dundonald</div><div class="area"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Bangor</div><div class="area"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Downpatrick</div><div class="area"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Carryduff</div><div class="area"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Newtownards</div><div class="area"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Ballymena</div><div class="area"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Glengormley</div></div>
+<p class="muted" style="margin-top:1.6rem;font-size:.95rem">Not sure if we cover you? Just call and ask.</p></div></section>
+
+<section id="security" aria-labelledby="h-m"><div class="wrap split">
+<div><span class="eyebrow">High-security cylinders</span><h2 id="h-m" style="font-size:clamp(2rem,4.2vw,3.1rem);margin-top:.9rem">Distributor of Mul-T-Lock break-secure cylinders.</h2>
+<p style="color:var(--muted);margin-top:1rem;font-size:1.08rem">Ask us about upgrading your door to a Mul-T-Lock break-secure cylinder.</p>
+<p style="margin-top:1.4rem"><a class="btn btn-ghost" href="https://belfastlocks.com/multlock.pdf" rel="nofollow noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg>Mul-T-Lock information (PDF)</a></p></div>
+<div><div class="trust">
+<div class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>ALOI member</h3><p>Associated Locksmiths of Ireland.</p></div>
+<div class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>24/7/365</h3><p>Available around the clock, every day of the year.</p></div>
+<div class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg></span><h3>Pay by card</h3><p>Major credit and debit cards accepted.</p></div></div>
+<p style="margin-top:1.4rem;font-size:.82rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--muted)">Brands we work with</p>
+<div class="brands" style="margin-top:.7rem"><span class="brand-pill">Mul-T-Lock</span><span class="brand-pill">Chubb</span><span class="brand-pill">ERA</span><span class="brand-pill">Union</span></div></div>
+</div></section>
+
+<section class="alt" id="contact" aria-labelledby="h-c"><div class="wrap">
+<div class="sec-head"><span class="eyebrow">Contact</span><h2 id="h-c">Need a locksmith now? Call. Planning ahead? Message us.</h2></div>
+<div class="contact-grid">
+<div><div class="c-list"><a class="c-item" href="tel:+442890421500"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h3l2 5-2.2 1.3a12 12 0 0 0 6.9 6.9L16 14l5 2v3a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></span><span><small>24-hour line</small><b>02890 421500</b></span></a><a class="c-item" href="mailto:info@belfastlocks.com"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>Email</small><b>info@belfastlocks.com</b></span></a><a class="c-item" href="https://www.google.com/maps/search/?api=1&query=92b+Bangor+Road+Holywood+BT18+0LR"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><span><small>Address</small><b>Belfast Locks Ltd, 92b Bangor Road, Holywood, Co. Down BT18 0LR</b></span></a><div class="c-item"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><span><small>Opening hours</small><b>24 hours a day, 7 days a week, 365 days a year</b></span></div></div></div>
+<form class="enq" novalidate><h3>Non-urgent enquiry</h3><div class="row"><label>Name<input name="name" autocomplete="name"></label><label>Phone<input name="phone" type="tel" autocomplete="tel"></label></div><label>Town<select name="town"><option>Belfast</option><option>Holywood</option><option>Carrickfergus</option><option>Lisburn</option><option>Dundonald</option><option>Bangor</option><option>Downpatrick</option><option>Carryduff</option><option>Newtownards</option><option>Ballymena</option><option>Glengormley</option><option>Somewhere else</option></select></label><label>Service<select name="svc"><option>Lost keys</option><option>Broken keys</option><option>New locks</option><option>uPVC locks</option><option>Locks rekeyed</option><option>Car opening</option><option>Lock repairs</option><option>Master keying</option></select></label><label>Message<textarea name="message" placeholder="Tell us a little about the job"></textarea></label><button class="btn btn-primary" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Send message</button><p class="ok" role="status">Thanks. This is a concept preview, so the form isn't connected yet. Please call Belfast Locks on <a href="tel:+442890421500">02890 421500</a> or email <a href="mailto:info@belfastlocks.com">info@belfastlocks.com</a>.</p><p class="note">Preview only: on the live site this form would send straight to info@belfastlocks.com.</p></form>
+</div><p style="margin-top:1.2rem;color:var(--muted);font-size:.95rem"><b>Locked out right now?</b> Please call 02890 421500 rather than using the form.</p></div></section>
+</main>
+<footer class="ft"><div class="wrap"><div class="cols"><div><div style="display:flex;gap:.7rem;align-items:center"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#ffc61a"/><circle cx="15" cy="23" r="6.5" fill="none" stroke="#141414" stroke-width="3"/><path d="M20 18 31 7M27 11l3 3M24 14l2.5 2.5" stroke="#141414" stroke-width="3" stroke-linecap="round"/></svg><b style="font-family:var(--font-head);color:#fff;font-size:1.15rem">Belfast Locks</b></div><p style="margin-top:1rem;max-width:36ch">Your local 24-hour locksmith. Distributor of Mul-T-Lock break-secure cylinders.</p></div>
+<div><h4>24-hour line</h4><p><a href="tel:+442890421500" style="font-size:1.3rem;color:#ffc61a;font-weight:700">02890 421500</a><br><a href="mailto:info@belfastlocks.com">info@belfastlocks.com</a></p></div>
+<div><h4>Address</h4><p>92b Bangor Road, Holywood<br>Co. Down BT18 0LR</p></div></div><div class="legal"><span>© 2026 Belfast Locks Ltd · Registered in Northern Ireland, company no. NI030822</span><span>Concept preview by <a href="https://pocketforgestudios.com/websites/" style="text-decoration:underline">Pocket Forge Studios</a>. Not affiliated with or endorsed by Belfast Locks Ltd; shared privately for their review.</span></div></div></footer>
+<div class="callbar"><a class="btn btn-primary" href="tel:+442890421500"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h3l2 5-2.2 1.3a12 12 0 0 0 6.9 6.9L16 14l5 2v3a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Call 24/7</a><a class="btn btn-ghost" href="mailto:info@belfastlocks.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a></div>
+<script>
+document.querySelectorAll('form.enq').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();f.classList.add('sent');var o=f.querySelector('.ok');if(o){o.setAttribute('tabindex','-1');o.focus();}});});
+</script>
+</body>
+</html>
