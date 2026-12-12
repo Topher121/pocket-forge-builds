@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="googlebot" content="noindex, nofollow">
+<title>Beccles Plumbing &amp; Heating | 24/7 plumbing, heating, gas, oil &amp; LPG · Concept preview</title>
+<meta name="description" content="Same-day plumbing and heating, boilers, landlord certificates and bathrooms across Beccles, Lowestoft, Bungay and Norwich.">
+<meta name="theme-color" content="#0b2038">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<style>
+
+:root{--font-head:"Plus Jakarta Sans",system-ui,sans-serif;--font-body:"Inter",system-ui,sans-serif;--head-weight:800;--head-track:-.03em;
+--bg:#f4f8fb;--bg-alt:#e8f0f6;--card:#ffffff;--ink:#0b2038;--muted:#4c5f74;--line:#d9e4ee;--line-strong:#c3d3e1;
+--accent:#ff5a36;--accent-ink:#ffffff;--accent-soft:#ffe3db;--accent-text:#d63c1b;
+--hdr-bg:#ffffff;--hdr-ink:#0b2038;--hdr-muted:#5d6f83;--dark:#0b2038;--dark-ink:#eef4fa;--dark-muted:#a8bacd;--ft-bg:#07172a;--radius:18px;--radius-btn:12px}
+
+/* Concept preview base. Theme comes from :root vars set per page. */
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--font-body);font-size:17px;line-height:1.65;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--font-head);line-height:1.08;letter-spacing:var(--head-track,-.02em);font-weight:var(--head-weight,700);text-wrap:balance}
+p{text-wrap:pretty}
+.wrap{width:min(1200px,100% - 2*clamp(1.1rem,4vw,2.5rem));margin-inline:auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+
+/* Preview banner */
+.pf-banner{background:#0e1726;color:#dfe8f3;font:500 13px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;letter-spacing:.01em;text-align:center;padding:8px 14px;position:relative;z-index:60}
+.pf-banner strong{color:#fff;font-weight:650}
+@media (max-width:600px){.pf-banner .pf-more{display:none}.pf-banner{font-size:12px;padding:7px 12px}}
+.pf-banner a{color:#55dcf2;text-underline-offset:2px;white-space:nowrap}
+
+/* Header */
+.hdr{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--hdr-bg) 92%,transparent);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;gap:1.25rem;min-height:70px}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;margin-right:auto;min-width:0}
+.mark{width:40px;height:40px;flex:none}
+.brand .bn{font-family:var(--font-head);font-weight:var(--head-weight,700);font-size:1.12rem;line-height:1.05;color:var(--hdr-ink);letter-spacing:-.01em}
+.brand .bs{display:block;font-family:var(--font-body);font-weight:500;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--hdr-muted);margin-top:3px}
+.nav{display:flex;gap:1.6rem}
+.nav a{text-decoration:none;color:var(--hdr-ink);font-size:.95rem;font-weight:500;opacity:.85}
+.nav a:hover{opacity:1;text-decoration:underline;text-underline-offset:5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;font:600 1rem/1 var(--font-body);text-decoration:none;border-radius:var(--radius-btn,10px);padding:.95rem 1.35rem;border:2px solid transparent;transition:transform .15s,background .15s,box-shadow .15s;cursor:pointer;white-space:nowrap}
+.btn svg{width:18px;height:18px;flex:none}
+.btn-primary{background:var(--accent);color:var(--accent-ink);box-shadow:0 8px 24px -10px var(--accent)}
+.btn-primary:hover{transform:translateY(-1px);filter:brightness(1.06)}
+.btn-ghost{border-color:currentColor;color:inherit;background:transparent}
+.btn-ghost:hover{background:color-mix(in srgb,currentColor 10%,transparent)}
+.hdr .btn{padding:.7rem 1rem;font-size:.95rem}
+@media (max-width:900px){.nav{display:none}}
+@media (max-width:480px){.brand .bs{display:none}.hdr .btn .lbl{display:none}.hdr .btn{padding:.7rem .8rem}.brand .bn{font-size:1rem}}
+
+/* Sections */
+section{padding-block:clamp(4rem,9vw,7.5rem)}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;font:700 .78rem/1 var(--font-body);letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text,var(--accent))}
+.eyebrow::before{content:"";width:22px;height:2px;background:currentColor}
+.sec-head{max-width:760px;margin-bottom:clamp(2.2rem,5vw,3.5rem)}
+.sec-head h2{font-size:clamp(2rem,4.4vw,3.3rem);margin-top:.9rem}
+.sec-head p{color:var(--muted);font-size:1.1rem;margin-top:1rem;max-width:62ch}
+.alt{background:var(--bg-alt)}
+.dark{background:var(--dark);color:var(--dark-ink)}
+.dark .sec-head p,.dark .muted{color:var(--dark-muted)}
+
+/* Cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:clamp(1rem,2vw,1.5rem)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius,16px);padding:clamp(1.4rem,2.5vw,2rem);position:relative;overflow:hidden}
+.card h3{font-size:1.3rem;margin:1.1rem 0 .6rem}
+.card p{color:var(--muted);font-size:.98rem}
+.card ul{list-style:none;margin-top:.9rem;display:grid;gap:.45rem}
+.card li{display:flex;gap:.6rem;font-size:.96rem;color:var(--ink)}
+.card li::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--accent);margin-top:.62em}
+.ico{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent-text,var(--accent))}
+.ico svg{width:28px;height:28px}
+.dark .card{background:color-mix(in srgb,var(--dark-ink) 6%,transparent);border-color:color-mix(in srgb,var(--dark-ink) 14%,transparent)}
+.dark .card p{color:var(--dark-muted)}
+.dark .card li{color:var(--dark-ink)}
+
+/* Chips */
+.chips{display:flex;flex-wrap:wrap;gap:.55rem}
+.chip{display:inline-flex;align-items:center;gap:.45rem;padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:.92rem;font-weight:500}
+.chip svg{width:16px;height:16px;color:var(--accent-text,var(--accent))}
+
+/* Split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(2rem,6vw,5rem);align-items:center}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+
+/* Contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(1.5rem,4vw,3rem);align-items:start}
+@media (max-width:860px){.contact-grid{grid-template-columns:1fr}}
+.c-list{display:grid;gap:1rem}
+.c-item{display:flex;gap:1rem;align-items:flex-start;padding:1.1rem 1.2rem;border-radius:14px;background:var(--card);border:1px solid var(--line);text-decoration:none}
+.c-item .ico{width:44px;height:44px;border-radius:12px}
+.c-item .ico svg{width:22px;height:22px}
+.c-item small{display:block;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.c-item b{font-size:1.08rem;font-weight:600;word-break:break-word}
+a.c-item:hover{border-color:var(--accent)}
+.dark .c-item{background:color-mix(in srgb,var(--dark-ink) 6%,transparent);border-color:color-mix(in srgb,var(--dark-ink) 14%,transparent)}
+.dark .c-item small{color:var(--dark-muted)}
+form.enq{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:var(--radius,16px);padding:clamp(1.4rem,3vw,2.2rem);display:grid;gap:1rem;box-shadow:0 30px 60px -40px rgba(0,0,0,.45)}
+form.enq h3{font-size:1.45rem}
+form.enq .row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+@media (max-width:560px){form.enq .row{grid-template-columns:1fr}}
+form.enq label{display:grid;gap:.35rem;font-size:.88rem;font-weight:600}
+form.enq input,form.enq select,form.enq textarea{font:inherit;font-size:1rem;padding:.8rem .9rem;border-radius:10px;border:1.5px solid var(--line-strong,var(--line));background:var(--bg);color:var(--ink);width:100%}
+form.enq textarea{min-height:120px;resize:vertical}
+form.enq input:focus,form.enq select:focus,form.enq textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+form.enq .note{font-size:.84rem;color:var(--muted)}
+form.enq .ok{display:none;padding:.9rem 1rem;border-radius:10px;background:var(--accent-soft);font-size:.95rem}
+form.enq.sent .ok{display:block}
+.hours{width:100%;border-collapse:collapse;font-size:1rem}
+.hours td{padding:.6rem 0;border-bottom:1px solid var(--line)}
+.hours td:last-child{text-align:right;font-weight:600;white-space:nowrap;padding-left:1rem}
+
+/* Footer */
+footer.ft{background:var(--ft-bg,#0b0f14);color:var(--ft-ink,#c9d2dc);padding-block:3.5rem 2rem;font-size:.95rem}
+footer.ft .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+@media (max-width:760px){footer.ft .cols{grid-template-columns:1fr}}
+footer.ft h4{font-family:var(--font-body);font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;color:#fff;margin-bottom:.9rem;font-weight:700}
+footer.ft a{color:inherit;text-decoration:none}
+footer.ft a:hover{text-decoration:underline}
+footer.ft .legal{margin-top:2.5rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,.12);display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:space-between;font-size:.84rem;color:#8b97a5}
+
+/* Mobile call bar */
+.callbar{display:none}
+@media (max-width:760px){
+  .callbar{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;position:fixed;left:0;right:0;bottom:0;z-index:55;padding:.65rem .8rem calc(.65rem + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--hdr-bg) 94%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+  .callbar .btn{padding:.85rem .5rem;font-size:.95rem}
+  body{padding-bottom:78px}
+}
+.reveal{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+
+.hero{background:linear-gradient(180deg,#0b2038 0%,#0e2a4a 100%);color:#fff;position:relative;overflow:hidden;padding-block:clamp(3rem,7vw,6rem) clamp(3.5rem,8vw,6.5rem)}
+.hero .split{grid-template-columns:1.1fr .9fr}
+@media (max-width:860px){.hero .split{grid-template-columns:1fr}}
+.hero h1{font-size:clamp(2.5rem,5.8vw,4.6rem)}
+.hero h1 span{background:linear-gradient(90deg,#ff8a3d,#ff5a36);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{color:#c3d2e2;font-size:clamp(1.05rem,1.6vw,1.25rem);margin-top:1.2rem;max-width:44ch}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}.hero .btn-ghost{color:#fff}
+.badge247{display:inline-flex;align-items:center;gap:.55rem;font-weight:700;font-size:.85rem;color:#ffd2c6;background:rgba(255,90,54,.14);border:1px solid rgba(255,90,54,.4);padding:.5rem .85rem;border-radius:999px}
+.badge247 svg{width:16px;height:16px;color:#ff8a3d}
+.fuel{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2.2rem;max-width:520px}
+.fuel div{padding:.9rem 1rem;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14)}
+.fuel small{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:#a8bacd;font-weight:700}
+.fuel b{font-size:1.1rem}
+.flame-art{max-width:420px;width:100%;margin-inline:auto}
+@media (max-width:860px){.flame-art{max-width:220px;order:-1}}
+.accred{display:flex;flex-wrap:wrap;gap:.7rem}
+.acc{display:flex;align-items:center;gap:.6rem;padding:.8rem 1.1rem;border-radius:14px;background:var(--card);border:1px solid var(--line);font-weight:700}
+.acc svg{width:20px;height:20px;color:var(--accent-text)}
+.big3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+@media (max-width:960px){.big3{grid-template-columns:1fr}}
+.big3 .card h3{font-size:1.45rem}
+.quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+@media (max-width:960px){.quotes{grid-template-columns:1fr}}
+blockquote{margin:0;padding:1.6rem;border-radius:var(--radius);background:color-mix(in srgb,var(--dark-ink) 6%,transparent);border:1px solid color-mix(in srgb,var(--dark-ink) 14%,transparent);display:flex;flex-direction:column;gap:1rem;justify-content:space-between}
+blockquote p{font-size:1.02rem;line-height:1.6}
+blockquote cite{font-style:normal;color:var(--dark-muted);font-size:.92rem;font-weight:700}
+.towns{display:flex;flex-wrap:wrap;gap:.55rem}
+
+</style>
+</head>
+<body id="top">
+<div class="pf-banner" role="note"><strong>Concept preview by Pocket Forge Studios</strong> — not the official website of Beccles Plumbing &amp; Heating Limited.<span class="pf-more"> Details are taken from their public website.</span> <a href="https://www.becclesplumbingandheating.com/" rel="nofollow noopener">Official site: www.becclesplumbingandheating.com</a></div>
+<header class="hdr"><div class="wrap"><a class="brand" href="#top" aria-label="Beccles Plumbing &amp; Heating home"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#0b2038"/><path d="M20 31a7 7 0 0 0 7-7c0-4.6-3.4-7-4.6-11.6-2.3 2.3-3.4 4.6-3.4 6.9-1.2-1.2-2.3-2.3-2.3-4.6-2.3 2.3-3.7 5.6-3.7 9.3a7 7 0 0 0 7 7z" fill="#ff5a36"/><path d="M20 31a3.4 3.4 0 0 0 3.4-3.4c0-2.3-1.7-3.4-2.3-5.7-1.2 1.2-1.7 2.3-1.7 3.4-.6-.6-1.2-1.2-1.2-2.3-1.2 1.2-1.7 2.8-1.7 4.6A3.4 3.4 0 0 0 20 31z" fill="#ffd166"/></svg><span><span class="bn">Beccles Plumbing &amp; Heating</span><span class="bs">Gas · Oil · LPG · 24/7</span></span></a><nav class="nav" aria-label="Main"><a href="#services">Services</a><a href="#accreditations">Accreditations</a><a href="#reviews">Reviews</a><a href="#areas">Areas</a><a href="#contact">Contact</a></nav><a class="btn btn-primary" href="tel:+447788818031"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h3l2 5-2.2 1.3a12 12 0 0 0 6.9 6.9L16 14l5 2v3a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg><span class="lbl">07788 818031</span></a></div></header>
+<main>
+<section class="hero" aria-labelledby="h1"><div class="wrap split">
+<div class="reveal"><span class="badge247"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>On call 24 hours a day, 7 days a week</span>
+<h1 id="h1" style="margin-top:1.2rem">Plumbing &amp; heating, <span>same day.</span></h1>
+<p class="lead">Boilers, central heating, bathrooms, leaks and landlord certificates across the Norfolk and Suffolk borders, from Beccles and Bungay to Lowestoft and Norwich.</p>
+<div class="ctas"><a class="btn btn-primary" href="tel:+447788818031"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h3l2 5-2.2 1.3a12 12 0 0 0 6.9 6.9L16 14l5 2v3a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Call Ben · 07788 818031</a><a class="btn btn-ghost" href="#contact"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email us</a></div>
+<div class="fuel"><div><small>Fuel</small><b>Natural gas</b></div><div><small>Fuel</small><b>Oil</b></div><div><small>Fuel</small><b>LPG</b></div></div></div>
+<div class="reveal"><svg viewBox="0 0 400 420" class="flame-art" role="img" aria-label="Illustration of a boiler with a gas flame">
+<defs><linearGradient id="bx" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dbe6f0"/></linearGradient>
+<linearGradient id="fl" x1="0" x2="0" y1="1" y2="0"><stop offset="0" stop-color="#2b6fff"/><stop offset=".55" stop-color="#ff8a3d"/><stop offset="1" stop-color="#ffd166"/></linearGradient>
+<radialGradient id="gl" cx=".5" cy=".55" r=".5"><stop offset="0" stop-color="#ff5a36" stop-opacity=".35"/><stop offset="1" stop-color="#ff5a36" stop-opacity="0"/></radialGradient></defs>
+<circle cx="200" cy="210" r="200" fill="url(#gl)"/>
+<rect x="90" y="40" width="220" height="300" rx="22" fill="url(#bx)"/>
+<rect x="116" y="70" width="168" height="54" rx="10" fill="#0b2038"/><text x="200" y="105" text-anchor="middle" font-family="Plus Jakarta Sans,sans-serif" font-weight="800" font-size="24" fill="#59e3a7">65°C</text>
+<circle cx="150" cy="160" r="14" fill="#c3d3e1"/><circle cx="200" cy="160" r="14" fill="#c3d3e1"/><circle cx="250" cy="160" r="14" fill="#ff5a36"/>
+<rect x="140" y="196" width="120" height="110" rx="14" fill="#0e2a4a"/>
+<path d="M200 292c18 0 30-12 30-28 0-20-15-30-20-50-10 10-15 20-15 30-5-5-10-10-10-20-10 10-16 24-16 40 0 16 13 28 31 28z" fill="url(#fl)"/>
+<g stroke="#9fb4c8" stroke-width="10" stroke-linecap="round"><path d="M140 340v50M175 340v50M225 340v50M260 340v50"/></g>
+</svg></div></div></section>
+
+<section id="services" aria-labelledby="h-s"><div class="wrap">
+<div class="sec-head"><span class="eyebrow">What we do</span><h2 id="h-s">No job too large or too small.</h2><p>From a complete bathroom installation to a leaking tap, a dripping pipe or a blockage, you get the same friendly, efficient service.</p></div>
+<div class="big3">
+<article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21a6 6 0 0 0 6-6c0-4-3-6-4-10-2 2-3 4-3 6-1-1-2-2-2-4-2 2-3 5-3 8a6 6 0 0 0 6 6z"/></svg></span><h3>Boilers &amp; central heating</h3><p>Installation, servicing and repair of boilers and central heating, from a complete system to extra radiators.</p><ul><li>Boiler breakdowns, repairs and fault finding</li><li>Condensing, combi and system boilers</li><li>Combi boiler conversions</li><li>Radiator repairs, burst or frozen pipes</li></ul></article>
+<article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><h3>Emergency call-out</h3><p>Pipe bursts or leaks, loss of heating, blocked drains, sinks or toilets: we diagnose and deal with it with minimal fuss.</p><ul><li>24-hour call-out</li><li>Same-day service</li><li>Gas, oil and LPG breakdowns</li></ul></article>
+<article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V3h6v1M9 10h6M9 14h6M9 18h4"/></svg></span><h3>Landlord certificates</h3><p>Gas safety inspections and servicing for landlords, with reminders and tenant arrangements if you prefer.</p><ul><li>Gas Safety records</li><li>Appliance servicing</li><li>Reminders and tenant liaison</li></ul></article>
+</div>
+<div class="cards" style="margin-top:1.2rem">
+<article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></span><h3>Bathrooms &amp; showers</h3><p>Complete bathroom installations, showers, pumps and toilets.</p></article>
+<article class="card"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5 9-5z"/><path d="m3 13 9 5 9-5"/></svg></span><h3>Larger projects, managed</h3><p>We project-manage electricians, plasterers, tilers and builders, and make sure their work meets our standards.</p></article>
+</div></div></section>
+
+<section class="alt" id="accreditations" aria-labelledby="h-q"><div class="wrap split">
+<div><span class="eyebrow">Qualified &amp; registered</span><h2 id="h-q" style="font-size:clamp(2rem,4.2vw,3.1rem);margin-top:.9rem">You're in safe hands.</h2>
+<p style="color:var(--muted);font-size:1.08rem;margin-top:1rem">Trained to ACS and Gas Safe standards, members of OFTEC and qualified LPG specialists, and fully conversant with the latest gas safety regulations.</p></div>
+<div class="accred"><span class="acc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg>Gas Safe registered</span><span class="acc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 4.5 4.5L19 7"/></svg>City &amp; Guilds qualified</span><span class="acc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg>OFTEC member</span><span class="acc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21a6 6 0 0 0 6-6c0-4-3-6-4-10-2 2-3 4-3 6-1-1-2-2-2-4-2 2-3 5-3 8a6 6 0 0 0 6 6z"/></svg>LPG specialists</span><span class="acc"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>24/7 service</span></div></div></section>
+
+<section class="dark" id="reviews" aria-labelledby="h-r"><div class="wrap">
+<div class="sec-head"><span class="eyebrow" style="color:#ff8a3d">Recommendations</span><h2 id="h-r">What customers say about Ben.</h2><p>Taken from the recommendations page on our current website.</p></div>
+<div class="quotes"><blockquote><p>“Ben made light of the challenge and delivered a fantastically efficient system that saves us a lot of money on fuel and heats the house more effectively than we ever imagined possible.”</p><cite>Steve &amp; Vanessa, Kessingland</cite></blockquote><blockquote><p>“He was reasonably priced, and is always a pleasure to have around the house.”</p><cite>John, North Cove</cite></blockquote></div></div></section>
+
+<section id="areas" aria-labelledby="h-a"><div class="wrap">
+<div class="sec-head"><span class="eyebrow">Area coverage</span><h2 id="h-a">Covering the Norfolk and Suffolk borders.</h2><p>Plus other surrounding Suffolk and Norfolk areas.</p></div>
+<div class="towns"><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Beccles</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Bungay</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Harleston</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Halesworth</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Great Yarmouth</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Kessingland</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Norwich</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Loddon</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Lowestoft</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Diss</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Southwold</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Caister</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Wenhaston</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Bradwell</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Westhall</span><span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg>Filby</span></div></div></section>
+
+<section class="alt" id="contact" aria-labelledby="h-c"><div class="wrap">
+<div class="sec-head"><span class="eyebrow">Contact</span><h2 id="h-c">Book a visit or ask a question.</h2></div>
+<div class="contact-grid">
+<div><div class="c-list"><a class="c-item" href="tel:+447788818031"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h3l2 5-2.2 1.3a12 12 0 0 0 6.9 6.9L16 14l5 2v3a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg></span><span><small>Call Ben</small><b>07788 818031</b></span></a><a class="c-item" href="mailto:info@becclesplumbingandheating.com"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>Email</small><b>info@becclesplumbingandheating.com</b></span></a><a class="c-item" href="https://www.google.com/maps/search/?api=1&query=Blacksmiths+Gardens+Thurlton+NR14+6GJ"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></span><span><small>Address</small><b>11 Blacksmiths Gardens, Beccles Road, Thurlton, Norfolk NR14 6GJ</b></span></a></div></div>
+<form class="enq" novalidate><h3>Send an enquiry</h3><div class="row"><label>Name<input name="name" autocomplete="name"></label><label>Phone<input name="phone" type="tel" autocomplete="tel"></label></div><div class="row"><label>Town<input name="town"></label><label>Type of job<select name="job"><option>Boiler or heating</option><option>Emergency / breakdown</option><option>Landlord certificate</option><option>Bathroom or shower</option><option>Something else</option></select></label></div><label>Message<textarea name="message" placeholder="Tell us a little about the job"></textarea></label><button class="btn btn-primary" type="submit"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>Send enquiry</button><p class="ok" role="status">Thanks. This is a concept preview, so the form isn't connected yet. Please call Beccles Plumbing &amp; Heating on <a href="tel:+447788818031">07788 818031</a> or email <a href="mailto:info@becclesplumbingandheating.com">info@becclesplumbingandheating.com</a>.</p><p class="note">Preview only: on the live site this form would send straight to info@becclesplumbingandheating.com.</p></form>
+</div><p style="margin-top:1.2rem;color:var(--muted);font-size:.95rem"><b>Emergency?</b> Please call 07788 818031 rather than using the form.</p></div></section>
+</main>
+<footer class="ft"><div class="wrap"><div class="cols"><div><div style="display:flex;gap:.7rem;align-items:center"><svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#0b2038"/><path d="M20 31a7 7 0 0 0 7-7c0-4.6-3.4-7-4.6-11.6-2.3 2.3-3.4 4.6-3.4 6.9-1.2-1.2-2.3-2.3-2.3-4.6-2.3 2.3-3.7 5.6-3.7 9.3a7 7 0 0 0 7 7z" fill="#ff5a36"/><path d="M20 31a3.4 3.4 0 0 0 3.4-3.4c0-2.3-1.7-3.4-2.3-5.7-1.2 1.2-1.7 2.3-1.7 3.4-.6-.6-1.2-1.2-1.2-2.3-1.2 1.2-1.7 2.8-1.7 4.6A3.4 3.4 0 0 0 20 31z" fill="#ffd166"/></svg><b style="font-family:var(--font-head);color:#fff;font-size:1.15rem">Beccles Plumbing &amp; Heating</b></div><p style="margin-top:1rem;max-width:38ch">Plumbing, heating and gas, oil and LPG specialists on the Norfolk and Suffolk borders.</p></div>
+<div><h4>Contact</h4><p><a href="tel:+447788818031">Ben · 07788 818031</a><br><a href="mailto:info@becclesplumbingandheating.com">info@becclesplumbingandheating.com</a></p></div>
+<div><h4>Address</h4><p>11 Blacksmiths Gardens, Beccles Road<br>Thurlton, Norfolk NR14 6GJ</p></div></div><div class="legal"><span>© 2026 Beccles Plumbing &amp; Heating Limited · Registered in England, company no. 07980841 · Registered office: 7 Quay View Business Park, Barnards Way, Lowestoft NR32 2HD</span><span>Concept preview by <a href="https://pocketforgestudios.com/websites/" style="text-decoration:underline">Pocket Forge Studios</a>. Not affiliated with or endorsed by Beccles Plumbing &amp; Heating Limited; shared privately for their review.</span></div></div></footer>
+<div class="callbar"><a class="btn btn-primary" href="tel:+447788818031"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h3l2 5-2.2 1.3a12 12 0 0 0 6.9 6.9L16 14l5 2v3a2 2 0 0 1-2 2A17 17 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Call Ben</a><a class="btn btn-ghost" href="mailto:info@becclesplumbingandheating.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a></div>
+<script>
+document.querySelectorAll('form.enq').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();f.classList.add('sent');var o=f.querySelector('.ok');if(o){o.setAttribute('tabindex','-1');o.focus();}});});
+</script>
+</body>
+</html>
