@@ -35,6 +35,7 @@
      ================================================================== -->
 
 <style>
+@font-face { font-family:"DM Sans"; src:url("../../fonts/dmsans/DMSans[opsz,wght].ttf") format("truetype"); font-weight:100 1000; font-display:swap; }
 :root {
   --accent:      #16543c;
   --accent-soft: #e7f0e9;
@@ -46,7 +47,7 @@
   --rail:        320px;
 
   --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
-  --body:    "Inter", system-ui, -apple-system, sans-serif;
+  --body:    "DM Sans", Arial, sans-serif;
 
   /* the booking widget themes itself from these */
   --pfb-accent: var(--accent);
@@ -86,7 +87,7 @@ button { font: inherit; cursor: pointer; }
 }
 .status.shut { background: #f3efe6; color: var(--ink-soft); }
 .dot { width: 8px; height: 8px; border-radius: 50%; background: currentColor; flex: none; }
-.status:not(.shut) .dot { animation: pulse 2.4s ease-in-out infinite; }
+.status:not(.shut) .dot { animation: none; }
 @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
 
 .acts { display: flex; flex-direction: column; gap: 9px; }
