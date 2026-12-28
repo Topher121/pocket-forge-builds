@@ -1,41 +1,53 @@
+@font-face {
+  font-family:"Passion One";
+  src:url("fonts/passionone/PassionOne-Regular.ttf") format("truetype");
+  font-display:swap;
+}
+@font-face {
+  font-family:"DM Sans";
+  src:url("fonts/dmsans/DMSans[opsz,wght].ttf") format("truetype");
+  font-weight:100 1000;
+  font-display:swap;
+}
 /* Pocket Forge Studios: one stylesheet for the whole site.
    Colours are roles. A section changes its look by resetting the roles
    (.tone, .dark, .field); components only ever use the roles. */
 :root {
-  --navy:#0e1726; --cyan:#55dcf2;
+  --navy:#211C1A; --cyan:#FF6A1F;
 
-  --bg:#f4f7fa;          /* the ground */
-  --surface:#e3ebf2;     /* one tone step from the ground */
-  --ink:#0e1726;         /* main text */
-  --muted:#42526a;       /* secondary text */
-  --link:#0a5f78;        /* links and status lines */
-  --btn:#0e1726; --btn-ink:#ffffff; --btn-hover:#22355a;
+  --bg:#FFFAF3;          /* the ground */
+  --surface:#F6EEE4;     /* one tone step from the ground */
+  --ink:#211C1A;         /* main text */
+  --muted:#60554E;       /* secondary text */
+  --link:#9F3709;        /* links and status lines */
+  --btn:#FF6A1F; --btn-ink:#211C1A; --btn-hover:#FF884D;
 
   --margin:clamp(1rem, 2.2vw, 2rem);
   --gutter:clamp(.75rem, 1.4vw, 1.5rem);
   --gap:clamp(5rem, 11vw, 11rem);
   --r:6px;
 }
-.tone  { --bg:#e6edf3; --surface:#d4dfe9; }
-.dark  { --bg:#0e1726; --surface:#1b2a44; --ink:#e6eef8; --muted:#aebfd5; --link:#55dcf2;
-         --btn:#55dcf2; --btn-ink:#0e1726; --btn-hover:#8ce9f8; }
-.field { --bg:#55dcf2; --surface:#a5eefa; --ink:#0e1726; --muted:#12303f; --link:#0e1726;
-         --btn:#0e1726; --btn-ink:#ffffff; --btn-hover:#22355a; }
+.tone  { --bg:#F6EEE4; --surface:#EFE4D6; }
+.dark  { --bg:#211C1A; --surface:#2C2623; --ink:#FFFAF3; --muted:#D6C9BC; --link:#FF884D;
+         --btn:#FF6A1F; --btn-ink:#211C1A; --btn-hover:#FF884D; }
+.field { --bg:#F6EEE4; --surface:#FFFAF3; --ink:#211C1A; --muted:#60554E; --link:#9F3709;
+         --btn:#FF6A1F; --btn-ink:#211C1A; --btn-hover:#FF884D; }
 .tone, .dark, .field { background:var(--bg); color:var(--ink); }
 
 * { margin:0; padding:0; box-sizing:border-box; }
 html { scroll-behavior:smooth; -webkit-text-size-adjust:100%; }
 body {
-  font-family:"Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",sans-serif;
+  font-family:"DM Sans",Arial,sans-serif;
   font-size:18px; line-height:1.6; color:var(--ink); background:var(--bg);
 }
 img { display:block; max-width:100%; height:auto; }
 a { color:var(--link); text-underline-offset:.2em; }
 a:focus-visible, button:focus-visible, input:focus-visible { outline:3px solid var(--ink); outline-offset:3px; }
-h1, h2, h3, .mail {
-  font-family:"Segoe UI Variable Display","Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",sans-serif;
-  font-weight:700; text-wrap:balance;
+h1, h2, .mail {
+  font-family:"Passion One",Impact,"Arial Narrow",sans-serif;
+  font-weight:400; letter-spacing:-.012em; text-wrap:balance;
 }
+h3 { font-family:"DM Sans",Arial,sans-serif; font-weight:700; text-wrap:balance; }
 p { text-wrap:pretty; }
 .skip { position:absolute; left:-999px; top:0; background:var(--navy); color:#fff; padding:12px 18px; z-index:5; }
 .skip:focus { left:var(--margin); top:8px; }
@@ -166,7 +178,7 @@ figure.wide img { width:100%; border-radius:var(--r); }
 /* Live previews of the example sites */
 .phones { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:var(--gutter); }
 .phone { display:block; text-decoration:none; color:var(--ink); }
-.phone .screen { display:block; position:relative; aspect-ratio:390 / 720; overflow:hidden; border:6px solid var(--navy); border-radius:22px; background:var(--surface); }
+.phone .screen { display:block; position:relative; aspect-ratio:390 / 720; overflow:hidden; border:6px solid var(--ink); border-radius:22px; background:var(--surface); }
 .phone iframe { position:absolute; left:0; top:0; width:390px; height:720px; border:0; transform-origin:0 0; pointer-events:none; }
 .phone h3 { font-size:22px; line-height:1.2; margin-top:1rem; }
 .phone .what { display:block; color:var(--muted); font-size:16px; margin-top:.25rem; }
@@ -214,3 +226,6 @@ details p { margin-top:.75rem; color:var(--muted); font-size:16px; }
   .phone .screen { border-width:3px; border-radius:12px; }
 }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+
+/* Small inline icons next to button and link text (decorative; the text stays) */
+.ico { display:inline-block; width:1.15em; height:1.15em; fill:currentColor; vertical-align:-.2em; margin-right:.5em; }
